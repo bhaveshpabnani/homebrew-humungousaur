@@ -2,6 +2,7 @@
 
 ```bash
 brew tap bhaveshpabnani/humungousaur
+brew trust bhaveshpabnani/humungousaur
 brew install --cask humungousaur
 ```
 
